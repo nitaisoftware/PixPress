@@ -1,0 +1,7 @@
+:root{
+  --ink:#1a1613; --ink2:#3a332c; --paper:#efe9dd; --card:#fffdf8;
+  --accent:#ff5a36; --accent-d:#e0431f; --gold:#e8a03d; --muted:#8c8377; --line:#e2dacb; --ok:#2f9e6f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
+button{cursor:pointer}
